@@ -15,3 +15,9 @@
 ### [5.关于错误加入Google应用签名问题](https://github.com/Nikki8545/hello-world/wiki/%E5%85%B3%E4%BA%8E%E6%B3%A8%E6%84%8F%E4%B8%8D%E8%A6%81%E9%94%99%E8%AF%AF%E5%8A%A0%E5%85%A5Google%E7%AD%BE%E5%90%8D)
 
 ### [6. 新APP上线即添加订阅操作及测试流程](https://github.com/Nikki8545/hello-world/wiki/%E6%96%B0APP%E4%B8%8A%E7%BA%BF%E5%8D%B3%E6%B7%BB%E5%8A%A0%E8%AE%A2%E9%98%85%E6%93%8D%E4%BD%9C%E5%8F%8A%E6%B5%8B%E8%AF%95%E6%B5%81%E7%A8%8B)
+
+
+### 7. AB测试历史记录（详见SVN）
+
+* svn://192.168.1.18/trunk/02.OP_Team/00.运营日记
+
