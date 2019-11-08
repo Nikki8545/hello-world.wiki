@@ -4,6 +4,12 @@
 
 ### 3. 本地化
 
+4.Alpha、Beta 测试渠道培训（详见SVN PPT）
+
+
+* svn://192.168.1.18/trunk/02.OP_Team/05.运营知识PPT/Alpha与Beta版本培训.pptx
+
+
 
 
 ### [5.关于错误加入Google应用签名问题](https://github.com/Nikki8545/hello-world/wiki/%E5%85%B3%E4%BA%8E%E6%B3%A8%E6%84%8F%E4%B8%8D%E8%A6%81%E9%94%99%E8%AF%AF%E5%8A%A0%E5%85%A5Google%E7%AD%BE%E5%90%8D)
