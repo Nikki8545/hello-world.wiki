@@ -1,1 +1,1 @@
-### [1.Sensor Tower 操作指南](https://help.sensortower-china.com/support/home)
+### [1.Sensor Tower 操作指南](https://help.sensortower-china.com/support/solutions/44000229637)
