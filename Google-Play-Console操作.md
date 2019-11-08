@@ -3,3 +3,7 @@
 ### 2.[元数据优化](https://github.com/Nikki8545/hello-world/wiki/%E5%85%83%E6%95%B0%E6%8D%AE%E4%BC%98%E5%8C%96)
 
 ### 3. 本地化
+
+
+
+### [5.关于错误加入Google应用签名问题](https://github.com/Nikki8545/hello-world/wiki/%E5%85%B3%E4%BA%8E%E6%B3%A8%E6%84%8F%E4%B8%8D%E8%A6%81%E9%94%99%E8%AF%AF%E5%8A%A0%E5%85%A5Google%E7%AD%BE%E5%90%8D)
