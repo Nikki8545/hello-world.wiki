@@ -21,3 +21,7 @@
 
 * svn://192.168.1.18/trunk/02.OP_Team/00.运营日记
 
+
+
+### [8. Google管理中心帮助文档](https://support.google.com/googleplay/android-developer/?hl=zh-Hans#topic=3450769)
+
