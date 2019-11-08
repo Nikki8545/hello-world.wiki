@@ -2,9 +2,9 @@
 
 ### 2.[元数据优化](https://github.com/Nikki8545/hello-world/wiki/%E5%85%83%E6%95%B0%E6%8D%AE%E4%BC%98%E5%8C%96)
 
-### 3. 本地化
+### [3.本地化](https://github.com/Nikki8545/hello-world/wiki/%E6%9C%AC%E5%9C%B0%E5%8C%96)
 
-4.Alpha、Beta 测试渠道培训（详见SVN PPT）
+### 4.Alpha、Beta 测试渠道培训（详见SVN PPT）
 
 
 * svn://192.168.1.18/trunk/02.OP_Team/05.运营知识PPT/Alpha与Beta版本培训.pptx
