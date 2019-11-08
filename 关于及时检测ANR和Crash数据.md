@@ -1,7 +1,4 @@
-### 1.Google Play后台会有每个版本及整体的ANR和Crash数据，这个数据需要及时监测。
-
-
-### 2.Play Console - there's a "Vitals" very important for organic traffic Definitely Safe - Crash 1.09%/ ANR 0.47% / Wake Lock 0.1%，对于一个app的关键字排名和是否被推荐，发布后台的vitals会是一个比较重要的指标。
+Google Play后台会有每个版本及整体的ANR和Crash数据，对于一个app的关键字排名和是否被推荐，这个数据是发布后的重要指标，需要及时监测。
 
 
 **Crash 1.09%/ ANR 0.47% / Wake Lock 0.1% 这三个值是一个安全线，比这些指标差的app，会受到负面的影响，从而影响organic traffic。**
