@@ -19,11 +19,14 @@
 ### [7. 新APP上线即添加订阅操作及测试流程](https://github.com/Nikki8545/hello-world/wiki/%E6%96%B0APP%E4%B8%8A%E7%BA%BF%E5%8D%B3%E6%B7%BB%E5%8A%A0%E8%AE%A2%E9%98%85%E6%93%8D%E4%BD%9C%E5%8F%8A%E6%B5%8B%E8%AF%95%E6%B5%81%E7%A8%8B)
 
 
-### 8. AB测试历史记录（详见SVN）
+### [8. APP上线后创建订阅商品流程](https://github.com/Nikki8545/hello-world/wiki/APP%E4%B8%8A%E7%BA%BF%E5%90%8E%E5%88%9B%E5%BB%BA%E8%AE%A2%E9%98%85%E5%95%86%E5%93%81%E6%B5%81%E7%A8%8B)
+
+
+### 9. AB测试历史记录（详见SVN）
 
 * svn://192.168.1.18/trunk/02.OP_Team/00.运营日记
 
 
 
-### [9. Google管理中心帮助文档](https://support.google.com/googleplay/android-developer/?hl=zh-Hans#topic=3450769)
+### [10. Google管理中心帮助文档](https://support.google.com/googleplay/android-developer/?hl=zh-Hans#topic=3450769)
 
